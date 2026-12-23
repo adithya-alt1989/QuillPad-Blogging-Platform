@@ -72,4 +72,3 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 =======
 # QuillPad-Blogging-Platform
 Full-stack MERN blogging platform
->>>>>>> 2557455a87d5516ad38f6990de863a6e9cfb6fc2
